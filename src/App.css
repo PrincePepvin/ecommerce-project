@@ -1,0 +1,38 @@
+
+nav{
+  background-color: blue;
+  padding: 40px;
+  width:100%;
+}
+nav input{
+  padding: 20px;
+ 
+  font-size: 18px;
+}
+.product-card{
+  background:wheat;
+  padding: 15px;
+  border: 1px solid lightgrey;
+  text-align: center;
+}
+.product-card img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+h3{
+  margin: 25px 0;
+}
+.p{
+  margin: 5px 0;
+}
+.container{
+  width:90%;
+  display: grid;
+  margin: 20px auto;
+  grid-template-columns: repeat(4,1fr);
+  
+}
+.button{
+  margin: 10px;
+}
